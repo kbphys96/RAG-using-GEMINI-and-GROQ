@@ -1,5 +1,5 @@
 Docu-Chat with Groq and Gemini 💬
-This project is a simple yet powerful Retrieval-Augmented Generation (RAG) application that allows you to chat with your PDF documents. It uses a Streamlit front-end for a user-friendly interface, LangChain to build the RAG pipeline, Groq for lightning-fast large language model inference with Gemma 2, and Google's Gemini for robust document embeddings.
+This project is a simple yet powerful Retrieval-Augmented Generation (RAG) application that allows you to chat with your PDF documents. It uses a Streamlit front-end for a user-friendly interface, LangChain to build the RAG pipeline, Groq for lightning-fast large language model inference with the Gemma 2 model, and Google's Gemini for robust document embeddings.
 
 ✨ Features
 PDF Upload: Easily upload your PDF documents to be processed.
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 🔑 API Key Configuration
 To use the Groq and Google Gemini APIs, you need to set up your API keys.
 
-Create a folder named .streamlit in the root directory of your project (the same folder where your app.py file is).
+Create a folder named .streamlit in the root directory of your project.
 
 Create a file inside this new folder named secrets.toml.
 
